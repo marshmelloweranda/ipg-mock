@@ -120,7 +120,7 @@ export const ResultScreen: React.FC<ResultScreenProps> = ({
 
       <div className="space-y-4">
         <button
-          onClick={onReturnToMerchant}
+          // onClick={onReturnToMerchant}
           className={`
             w-full max-w-md mx-auto flex items-center justify-center space-x-2 px-6 py-3 rounded-lg font-semibold transition-colors
             ${isSuccess 
@@ -130,7 +130,7 @@ export const ResultScreen: React.FC<ResultScreenProps> = ({
           `}
         >
           <ExternalLink size={18} />
-          <span>Return to {transaction.merchantName}</span>
+         <a href="http://localhost:3001/dmt/confirmation"> <span>Return to {transaction.merchantName}</span></a>
           <ArrowRight size={18} />
         </button>
         

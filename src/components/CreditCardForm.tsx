@@ -87,12 +87,12 @@ export const CreditCardForm: React.FC<CreditCardFormProps> = ({
     );
     
     // Mark all fields as touched
-    setTouched({
-      cardNumber: true,
-      expiryDate: true,
-      cvv: true,
-      cardholderName: true
-    });
+    // setTouched({
+    //   cardNumber: true,
+    //   expiryDate: true,
+    //   cvv: true,
+    //   cardholderName: true
+    // });
 
     if (allFieldsValid) {
       onSubmit(formData);
