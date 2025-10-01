@@ -130,7 +130,7 @@ export const ResultScreen: React.FC<ResultScreenProps> = ({
           `}
         >
           <ExternalLink size={18} />
-         <a href="http://localhost:3001/dmt/confirmation"> <span>Return to {transaction.merchantName}</span></a>
+         <a href="http://localhost:3009/dmt/confirmation"> <span>Return to {transaction.merchantName}</span></a>
           <ArrowRight size={18} />
         </button>
         
